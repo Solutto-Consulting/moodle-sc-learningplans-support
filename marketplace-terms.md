@@ -6,8 +6,8 @@
 
 **Products and prices.** Each price is a single payment in US dollars before applicable taxes.
 
-- **Solutto Learning Plans Standard — USD 179.** The purchase includes installers for the learning plan manager and the learner Dashboard block.
-- **Solutto Time Tracking Standard — USD 249.** The purchase includes installers for the time tracking engine, learner block, reports and activity access condition.
+- **Solutto Learning Plans Standard — USD 71.60.** The purchase includes installers for the learning plan manager and the learner Dashboard block.
+- **Solutto Time Tracking Standard — USD 99.60.** The purchase includes installers for the time tracking engine, learner block, reports and activity access condition.
 
 **Delivery and coverage.** After payment confirmation, Solutto supplies the purchased product as a digital download with the installers listed above, source code and manuals in English and Spanish. If a file is missing or inaccessible, email us with the product name and the email used for the purchase. Each purchase covers the updates Solutto publishes for that product during the 365 days following payment confirmation. During that period we provide technical support for one production Moodle installation, including up to four support enquiries. You may report any number of defects without using those enquiries. Coverage ends after 365 days and there is no automatic renewal.
 
@@ -23,8 +23,8 @@ Email info@soluttoconsulting.com with the product name, purchase email and order
 
 **Productos y precios.** Cada precio corresponde a un pago único en dólares estadounidenses antes de los impuestos aplicables.
 
-- **Solutto Learning Plans Standard — 179 USD.** La compra incluye los instaladores del gestor de planes de aprendizaje y del bloque del Área personal del alumno.
-- **Solutto Time Tracking Standard — 249 USD.** La compra incluye los instaladores del motor de seguimiento del tiempo, del bloque del alumno, de los informes y de la condición de acceso a actividades.
+- **Solutto Learning Plans Standard — 71,60 USD.** La compra incluye los instaladores del gestor de planes de aprendizaje y del bloque del Área personal del alumno.
+- **Solutto Time Tracking Standard — 99,60 USD.** La compra incluye los instaladores del motor de seguimiento del tiempo, del bloque del alumno, de los informes y de la condición de acceso a actividades.
 
 **Entrega y cobertura.** Tras la confirmación del pago, Solutto entrega el producto adquirido mediante descarga digital con los instaladores indicados, el código fuente y los manuales en español e inglés. Si falta un archivo o no puedes acceder a él, escríbenos con el nombre del producto y el correo que usaste al comprar. Cada compra cubre las actualizaciones que Solutto publique para ese producto durante los 365 días siguientes a la confirmación del pago. En ese período prestamos asistencia técnica para una instalación de Moodle en producción, con hasta cuatro consultas. Puedes comunicar defectos sin límite y sin consumir consultas. La cobertura termina al cabo de 365 días y no se renueva automáticamente.
 
