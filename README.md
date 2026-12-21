@@ -2,7 +2,9 @@
 
 ## Upgrading Moodle 4.5 to 5.3
 
-Solutto Learning Plans **1.3.1** for Moodle 5.3 includes manager and Dashboard block build `2026121801`. We tested Moodle 4.5.17 with manager 1.2.3 and block 1.2.1 upgrading to Moodle 5.3.2. The older 5.3 pair (1.2.2 and 1.2.0) cannot upgrade that 4.5 installation. If you rely on the Compliance Cycles 2.0.0 connector, postpone the upgrade until you have a compatible connector.
+Solutto Learning Plans **1.3.1** for Moodle 5.3 includes manager and Dashboard block build `2026121801`. We tested Moodle 4.5.17 with manager 1.2.3 and block 1.2.1 upgrading to Moodle 5.3.2. The older 5.3 pair (1.2.2 and 1.2.0) cannot upgrade that 4.5 installation.
+
+**If you use the Compliance Cycles connector**, install **Compliance Cycles 2.0.1** before or alongside Learning Plans 1.3.1. If Learning Plans 1.3.1 is already installed with Compliance Cycles 2.0.0, update only Compliance Cycles. After a manager version change, [review each linked programme](https://github.com/Solutto-Consulting/moodle-slcycles-support/blob/main/docs/en.md#linked-programme), check its requirements and roster, run the simulation and confirm the revision before restarting cron.
 
 1. Get **both 1.3.1 installers** before starting. If either is missing, email info@soluttoconsulting.com with the product name and the email used at checkout. Keep purchase information out of public issues.
 2. Rehearse on a copy. Follow [Moodle’s upgrade guide](https://docs.moodle.org/503/en/Upgrading). Pause cron, enable maintenance mode and back up the database, code and moodledata together.
@@ -11,7 +13,9 @@ Solutto Learning Plans **1.3.1** for Moodle 5.3 includes manager and Dashboard b
 
 ## Actualizar Moodle de 4.5 a 5.3
 
-Solutto Learning Plans **1.3.1** para Moodle 5.3 incluye el gestor y el bloque del Área personal, ambos con versión interna `2026121801`. Probamos el paso de Moodle 4.5.17 con gestor 1.2.3 y bloque 1.2.1 a Moodle 5.3.2. Los paquetes anteriores de 5.3 (1.2.2 y 1.2.0) no sirven para esa migración. Si dependes del conector de Compliance Cycles 2.0.0, aplaza el cambio hasta disponer de un conector compatible.
+Solutto Learning Plans **1.3.1** para Moodle 5.3 incluye el gestor y el bloque del Área personal, ambos con versión interna `2026121801`. Probamos el paso de Moodle 4.5.17 con gestor 1.2.3 y bloque 1.2.1 a Moodle 5.3.2. Los paquetes anteriores de 5.3 (1.2.2 y 1.2.0) no sirven para esa migración.
+
+**Si usas el conector de Compliance Cycles**, instala **Compliance Cycles 2.0.1** antes de Learning Plans 1.3.1 o en la misma actualización. Si ya tienes Learning Plans 1.3.1 con Compliance Cycles 2.0.0, actualiza solo Compliance Cycles. Cuando cambie la versión del gestor, [revisa cada programa vinculado](https://github.com/Solutto-Consulting/moodle-slcycles-support/blob/main/docs/es.md#programa-vinculado), comprueba sus requisitos y participantes, simula los cambios y confirma la revisión antes de reanudar el cron.
 
 1. Consigue **los dos instaladores 1.3.1** antes de comenzar. Si te falta alguno, escribe a info@soluttoconsulting.com con el nombre del producto y el correo de compra. Evita publicar datos del pedido en una incidencia.
 2. Ensaya en una copia. Sigue la [guía de actualización de Moodle](https://docs.moodle.org/503/en/Upgrading). Pausa cron, activa el mantenimiento y respalda juntos la base de datos, el código y moodledata.
